@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0,
+        maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#090914">
+  <meta name="description"
+        content="SHADOW SWITCH - A mysterious stickman shadow adventure.">
+  <title>SHADOW SWITCH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <header class="top-bar">
+      <div class="logo">SHADOW<span>SWITCH</span></div>
+      <div class="level-label">LEVEL 01</div>
+    </header>
+
+    <section class="game-area">
+      <canvas id="gameCanvas"></canvas>
+
+      <div id="startScreen" class="overlay">
+        <div class="game-title">SHADOW<br>SWITCH</div>
+        <p>Two worlds. One escape.</p>
+        <button id="startButton" class="main-button">
+          START GAME
+        </button>
+      </div>
+
+      <div id="messageScreen" class="overlay hidden">
+        <div id="messageTitle" class="game-title">
+          LEVEL COMPLETE
+        </div>
+        <p id="messageText">Your shadow found the way.</p>
+        <button id="restartButton" class="main-button">
+          PLAY AGAIN
+        </button>
+      </div>
+
+      <div class="game-hint" id="hint">
+        Find the glowing shadow rune!
+      </div>
+    </section>
+
+    <section class="control-panel">
+      <div class="movement-controls">
+        <button class="control-button" id="leftBtn"
+                aria-label="Move left">◀</button>
+        <button class="control-button" id="rightBtn"
+                aria-label="Move right">▶</button>
+      </div>
+
+      <div class="action-controls">
+        <button class="control-button shadow-button"
+                id="shadowBtn">SHADOW</button>
+        <button class="control-button jump-button"
+                id="jumpBtn">JUMP</button>
+      </div>
+    </section>
+
+    <div class="instruction">
+      MOVE · JUMP · CONTROL YOUR SHADOW
+    </div>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
