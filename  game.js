@@ -80,7 +80,7 @@ function resetGame() {
   player.grounded = false;
 
   shadow.x = 75;
-  shadow.y = 410;
+  shadow.y = 470;
 
   shadowMode = false;
   bridgeActive = false;
